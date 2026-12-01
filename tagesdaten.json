@@ -25,7 +25,9 @@
       "https://www.teltarif.de/vodafone-blackweek-anschlusspreis-klarmobil/news/107967.html",
       "https://www.handyhase.de/gewinnspiele/adventskalender-gewinnspiel-2026/"
     ],
-    "poolId": "trimexa-adventskalender-2026"
+    "poolId": "trimexa-adventskalender-2026",
+    "contestId": "gsm-2026-0006",
+    "contestIdType": "internal"
   },
   {
     "name": "ADAC Reisen",
@@ -49,7 +51,9 @@
     "explanation": "Vorab veröffentlichter Gewinnplan; aktuelles Türchen und Frage prüfen.",
     "sources": [
       "https://www.adacreisen.de/adventskalender-gewinn-details-einloesebedingungen"
-    ]
+    ],
+    "contestId": "gsm-2026-0005",
+    "contestIdType": "internal"
   },
   {
     "name": "OK! Magazin – Türchen 1",
@@ -73,7 +77,9 @@
     "explanation": "Artikel beschreibt Teilnahme durch Eintragen der Daten; tatsächliches Formular prüfen.",
     "sources": [
       "https://www.ok-magazin.de/gewinnspiele/adventskalender-tuerchen-1-gewinne-einen-100-euro-gutschein-fuer-tchibo-115361.html"
-    ]
+    ],
+    "contestId": "gsm-2026-0031",
+    "contestIdType": "internal"
   },
   {
     "name": "Familyflair",
@@ -97,7 +103,9 @@
     "sources": [
       "https://familyflair.de/adventskalender"
     ],
-    "explanation": "Veranstalter nennt 100 €; Teilnahmebedingungen prüfen."
+    "explanation": "Veranstalter nennt 100 €; Teilnahmebedingungen prüfen.",
+    "contestId": "gsm-2026-0063",
+    "contestIdType": "internal"
   },
   {
     "name": "HolidayCheck",
@@ -121,7 +129,9 @@
     "explanation": "Laut Veranstalter verrät Rudi im Video die Antwort. Keine Lösung geraten.",
     "sources": [
       "https://www.holidaycheck.de/adventskalender"
-    ]
+    ],
+    "contestId": "gsm-2026-0001",
+    "contestIdType": "internal"
   },
   {
     "name": "AIDA",
@@ -145,7 +155,9 @@
     "explanation": "Einzelwert der Gutscheine im Kalender; Zusatzpreis bei allen 30 Türchen. Keine Aussage über Zahl der Gewinner pro Tag.",
     "sources": [
       "https://aida.de/buchung/aktionen/adventskalender"
-    ]
+    ],
+    "contestId": "gsm-2026-0016",
+    "contestIdType": "internal"
   },
   {
     "name": "EDEKA & Ferrero",
@@ -169,7 +181,9 @@
     "explanation": "Höchster Einzelgewinn des gesamten Aktionspools, nicht garantierter Tagesgewinn; Minispiel erforderlich.",
     "sources": [
       "https://www.edeka-ferrero-gewinnspiel.de/teilnahmebedingungen"
-    ]
+    ],
+    "contestId": "gsm-2026-0057",
+    "contestIdType": "internal"
   },
   {
     "name": "BILDspielt",
@@ -193,7 +207,9 @@
     "explanation": "Hauptpreis des Kalenders; heutiger Preis noch nicht belegt.",
     "sources": [
       "https://spiele.bild.de/adventskalender/"
-    ]
+    ],
+    "contestId": "gsm-2026-0009",
+    "contestIdType": "internal"
   },
   {
     "name": "t-online",
@@ -217,7 +233,9 @@
     "explanation": "Hauptpreis des Kalenders; heutiger Preis noch nicht belegt.",
     "sources": [
       "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-kostenlos-online-registrieren.html"
-    ]
+    ],
+    "contestId": "gsm-2026-0003",
+    "contestIdType": "internal"
   },
   {
     "name": "Netzwelt / MediaMarkt",
@@ -243,7 +261,9 @@
     "sources": [
       "https://www.netzwelt.de/news/261530-netzwelt-adventskalender-startet-tuerchen-1-wartet-teufel-rockster-cross-2-stereo-set.html",
       "https://www.netzwelt.de/adventskalender-2026.html"
-    ]
+    ],
+    "contestId": "gsm-2026-0086",
+    "contestIdType": "internal"
   },
   {
     "name": "Tatonka",
@@ -270,7 +290,9 @@
     "sources": [
       "https://adventskalender.tatonka.com/teilnahmebedingungen",
       "https://adventskalender.tatonka.com/"
-    ]
+    ],
+    "contestId": "gsm-2026-0087",
+    "contestIdType": "internal"
   },
   {
     "name": "ALTERNATE",
@@ -295,7 +317,9 @@
     "explanation": "31 Türchen, jeweils sieben Tage geöffnet. Tagespreis nicht abrufbar. Teilnahmeformular und Bedingungen prüfen.",
     "sources": [
       "https://www.alternate.de/Adventskalender"
-    ]
+    ],
+    "contestId": "gsm-2026-0084",
+    "contestIdType": "internal"
   },
   {
     "name": "EURONICS",
@@ -320,7 +344,9 @@
     "explanation": "Offizielle Pressemitteilung bestätigt Kalender; Aktionsseite hier nicht abrufbar, keine Tagesfrage oder Preis geraten.",
     "sources": [
       "https://www.euronics-deutschland.de/presse/pressemeldungen/bei-euronics-gibt-es-dieses-jahr-mehr-unterm-baum/"
-    ]
+    ],
+    "contestId": "gsm-2026-0085",
+    "contestIdType": "internal"
   },
   {
     "name": "Hankook",
@@ -345,7 +371,9 @@
     "explanation": "Tagesquiz und kostenlose Teilnahme ab 18 in Deutschland laut Bedingungen; Frage und Gewinn nicht abrufbar.",
     "sources": [
       "https://www.hankook-promotion.de/adventskalender_Teilnahmebedingungen.htm"
-    ]
+    ],
+    "contestId": "gsm-2026-0088",
+    "contestIdType": "internal"
   },
   {
     "name": "Müller – Spielwaren",
@@ -370,7 +398,9 @@
     "explanation": "Online-Tagesquiz; konkrete Frage und Preis im abrufbaren Seiteninhalt nicht sichtbar.",
     "sources": [
       "https://www.mueller.de/aktuelles/gewinnspiele/spielwaren-adventskalender/?msockid=3e1d4b855b0865ca3b1b5d4d5ab564af"
-    ]
+    ],
+    "contestId": "gsm-2026-0089",
+    "contestIdType": "internal"
   },
   {
     "name": "Blauer Engel",
@@ -395,7 +425,9 @@
     "explanation": "Tagesverlosung per Formular; Preis und mögliche Frage nicht geprüft.",
     "sources": [
       "https://www.blauer-engel.de/de/teilnahmebedingungen-gewinnspiel-adventskalender"
-    ]
+    ],
+    "contestId": "gsm-2026-0090",
+    "contestIdType": "internal"
   },
   {
     "name": "Häfft",
@@ -420,7 +452,9 @@
     "sources": [
       "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html"
     ],
-    "termsUrl": "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html"
+    "termsUrl": "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html",
+    "contestId": "gsm-2026-0091",
+    "contestIdType": "internal"
   },
   {
     "name": "Goebel Porzellan",
@@ -445,7 +479,9 @@
     "sources": [
       "https://www.goebel-shop.de/adventskalender"
     ],
-    "termsUrl": "https://www.goebel-shop.de/adventskalender"
+    "termsUrl": "https://www.goebel-shop.de/adventskalender",
+    "contestId": "gsm-2026-0092",
+    "contestIdType": "internal"
   },
   {
     "name": "Terramania",
@@ -470,7 +506,9 @@
     "sources": [
       "https://terramania.de/article/teilnahmebedingungen"
     ],
-    "termsUrl": "https://terramania.de/article/teilnahmebedingungen"
+    "termsUrl": "https://terramania.de/article/teilnahmebedingungen",
+    "contestId": "gsm-2026-0093",
+    "contestIdType": "internal"
   },
   {
     "name": "KALTBACH / Emmi",
