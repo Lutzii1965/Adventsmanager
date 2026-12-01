@@ -1,0 +1,2 @@
+# Adventsmanager
+Automatische Gewinnspiel-Datenbank
