@@ -1,5 +1,6 @@
 {
-  "version": "8.0.0",
+  "version": "8.4.0",
+  "date": "2026-12-01",
   "releaseDate": "2026-12-01",
-  "notes": "Chrome-Seitenpanel, Katalog-Synchronisierung, Gewinncenter und optionale lokale Windows-Autostart-/Gmail-Einrichtung. Installation aus dem von ChatGPT bereitgestellten ZIP; keine automatische Installation."
+  "notes": "Optionaler Gemini-Quizassistent, interne Aktions-IDs, Arbeitsmodi und verschlüsselte externe Sicherung. Manuelles Update aus dem bereitgestellten ZIP; keine automatische Installation."
 }
