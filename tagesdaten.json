@@ -24,12 +24,13 @@
       "https://www.klarmobil.de/tarife/allnet-flat/allnet-flat-100-gb/P-4896739/",
       "https://www.teltarif.de/vodafone-blackweek-anschlusspreis-klarmobil/news/107967.html",
       "https://www.handyhase.de/gewinnspiele/adventskalender-gewinnspiel-2026/"
-    ]
+    ],
+    "poolId": "trimexa-adventskalender-2026"
   },
   {
     "name": "ADAC Reisen",
     "date": "2026-12-01",
-    "url": "https://www.adacreisen.de/adventskalender-gewinn-details-einloesebedingungen",
+    "url": "https://www.adacreisen.de/mehr-urlaub/adventskalender2026",
     "start": "2026-12-01",
     "end": "2026-12-24",
     "freq": "daily",
@@ -395,5 +396,80 @@
     "sources": [
       "https://www.blauer-engel.de/de/teilnahmebedingungen-gewinnspiel-adventskalender"
     ]
+  },
+  {
+    "name": "Häfft",
+    "date": "2026-12-01",
+    "url": "https://www.haefft.de/adventskalender.html",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "category": "Sachpreise",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "prize": "",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "unknown",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizielle Bedingungen: kostenlos, ab 18, Wohnsitz Deutschland, tägliche Quizfrage per Formular; nur am jeweiligen Tag. Konkrete Preise und Frage noch offen.",
+    "sources": [
+      "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html"
+    ],
+    "termsUrl": "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html"
+  },
+  {
+    "name": "Goebel Porzellan",
+    "date": "2026-12-01",
+    "url": "https://www.goebel-shop.de/adventskalender",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "category": "Haushalt / Sachpreise",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "prize": "",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "unknown",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizieller Kalender 2026 mit Porzellanpreisen; Teilnahme über verlinkte Veranstalterseite. Teilnahmeweg, tägliche Frist und konkrete Preise noch prüfen.",
+    "sources": [
+      "https://www.goebel-shop.de/adventskalender"
+    ],
+    "termsUrl": "https://www.goebel-shop.de/adventskalender"
+  },
+  {
+    "name": "Terramania",
+    "date": "2026-12-01",
+    "url": "https://terramania.de/adventskalender",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "category": "Reisen / Sachpreise",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "prize": "",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "unknown",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizieller Kalender und Teilnahmebedingungen 2026 gefunden; nur am jeweiligen Türchentag. Vollständiges Formular und Bedingungen noch prüfen.",
+    "sources": [
+      "https://terramania.de/article/teilnahmebedingungen"
+    ],
+    "termsUrl": "https://terramania.de/article/teilnahmebedingungen"
   }
 ]
