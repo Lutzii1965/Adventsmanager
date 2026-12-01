@@ -9,7 +9,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0001",
+    "contestIdType": "internal"
   },
   {
     "name": "ALDI Nord",
@@ -21,7 +23,9 @@
     "category": "Technik / Gutscheine",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0002",
+    "contestIdType": "internal"
   },
   {
     "name": "t-online",
@@ -33,7 +37,9 @@
     "category": "Reisen / Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0003",
+    "contestIdType": "internal"
   },
   {
     "name": "Schauinsland Reisen",
@@ -45,7 +51,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0004",
+    "contestIdType": "internal"
   },
   {
     "name": "ADAC Reisen",
@@ -58,7 +66,9 @@
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
     "eligibility": "candidate",
-    "rules": "https://www.adacreisen.de/teilnahmebedingungen-adventskalender"
+    "rules": "https://www.adacreisen.de/teilnahmebedingungen-adventskalender",
+    "contestId": "gsm-2026-0005",
+    "contestIdType": "internal"
   },
   {
     "name": "Handyhase",
@@ -70,7 +80,9 @@
     "category": "Technik",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0006",
+    "contestIdType": "internal"
   },
   {
     "name": "connect",
@@ -84,7 +96,9 @@
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
     "eligibility": "candidate",
     "note": "Tagespreis nur am jeweiligen Tag. Fehlende Quizfragen bis 26.12. für den Hauptgewinn nachholbar, kein rückwirkender Tagespreis.",
-    "rules": "https://www.connect.de/ratgeber/adventskalender-2026-gewinnspiel-registrieren-anmelden-kostenlos-3214409.html"
+    "rules": "https://www.connect.de/ratgeber/adventskalender-2026-gewinnspiel-registrieren-anmelden-kostenlos-3214409.html",
+    "contestId": "gsm-2026-0007",
+    "contestIdType": "internal"
   },
   {
     "name": "FOCUS online",
@@ -96,7 +110,9 @@
     "category": "Bargeld / Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0008",
+    "contestIdType": "internal"
   },
   {
     "name": "BILDspielt",
@@ -108,7 +124,9 @@
     "category": "Bargeld / Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0009",
+    "contestIdType": "internal"
   },
   {
     "name": "Dallmayr",
@@ -120,7 +138,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0010",
+    "contestIdType": "internal"
   },
   {
     "name": "Kaufland",
@@ -132,7 +152,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0011",
+    "contestIdType": "internal"
   },
   {
     "name": "Sinalco",
@@ -144,7 +166,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0012",
+    "contestIdType": "internal"
   },
   {
     "name": "FC Bayern",
@@ -156,7 +180,9 @@
     "category": "Fußball",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0013",
+    "contestIdType": "internal"
   },
   {
     "name": "BVB",
@@ -168,7 +194,9 @@
     "category": "Fußball",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0014",
+    "contestIdType": "internal"
   },
   {
     "name": "Hager",
@@ -180,7 +208,9 @@
     "category": "Sachpreise",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0015",
+    "contestIdType": "internal"
   },
   {
     "name": "AIDA",
@@ -192,7 +222,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0016",
+    "contestIdType": "internal"
   },
   {
     "name": "COMPUTER BILD",
@@ -204,7 +236,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0017",
+    "contestIdType": "internal"
   },
   {
     "name": "toom",
@@ -216,7 +250,9 @@
     "category": "Sachpreise / Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0018",
+    "contestIdType": "internal"
   },
   {
     "name": "tesa",
@@ -230,7 +266,9 @@
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
     "eligibility": "candidate",
     "note": "24 Rätsel ergeben einen Lösungssatz. Nur einmaliges Absenden vom 24.–31.12.; kein täglicher Gewinn. Fragen bleiben abrufbar.",
-    "rules": "https://www.tesa.com/de-de/buero-und-zuhause/lp/teilnahmebedingungen-consumer-gewinnspiel-adventskalender"
+    "rules": "https://www.tesa.com/de-de/buero-und-zuhause/lp/teilnahmebedingungen-consumer-gewinnspiel-adventskalender",
+    "contestId": "gsm-2026-0019",
+    "contestIdType": "internal"
   },
   {
     "name": "Aral",
@@ -242,7 +280,9 @@
     "category": "Erlebnisse / Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0020",
+    "contestIdType": "internal"
   },
   {
     "name": "F.A.Z. Selection",
@@ -254,7 +294,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0021",
+    "contestIdType": "internal"
   },
   {
     "name": "GewinnArena",
@@ -266,7 +308,9 @@
     "category": "Technik / Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0022",
+    "contestIdType": "internal"
   },
   {
     "name": "Abendzeitung München",
@@ -278,7 +322,9 @@
     "category": "Gutscheine",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0023",
+    "contestIdType": "internal"
   },
   {
     "name": "Fressnapf",
@@ -290,7 +336,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0024",
+    "contestIdType": "internal"
   },
   {
     "name": "HiFi-Journal",
@@ -302,7 +350,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0025",
+    "contestIdType": "internal"
   },
   {
     "name": "NESCAFÉ",
@@ -314,7 +364,9 @@
     "category": "Sachpreise",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0026",
+    "contestIdType": "internal"
   },
   {
     "name": "LEONARDO",
@@ -326,7 +378,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0027",
+    "contestIdType": "internal"
   },
   {
     "name": "KALDEWEI",
@@ -338,7 +392,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0028",
+    "contestIdType": "internal"
   },
   {
     "name": "AGRAVIS",
@@ -350,7 +406,9 @@
     "category": "Sachpreise",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0029",
+    "contestIdType": "internal"
   },
   {
     "name": "HARIBO",
@@ -362,7 +420,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0030",
+    "contestIdType": "internal"
   },
   {
     "name": "OK! Magazin – Türchen 1",
@@ -374,7 +434,9 @@
     "category": "Gutscheine",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0031",
+    "contestIdType": "internal"
   },
   {
     "name": "Ahoi Leipzig",
@@ -386,7 +448,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0032",
+    "contestIdType": "internal"
   },
   {
     "name": "Ich liebe Käse – Advent",
@@ -398,7 +462,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0033",
+    "contestIdType": "internal"
   },
   {
     "name": "ETL Adventskalender",
@@ -410,7 +476,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0034",
+    "contestIdType": "internal"
   },
   {
     "name": "SZ",
@@ -422,7 +490,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0035",
+    "contestIdType": "internal"
   },
   {
     "name": "Hannover 96",
@@ -434,7 +504,9 @@
     "category": "Fußball",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0036",
+    "contestIdType": "internal"
   },
   {
     "name": "ingame",
@@ -446,7 +518,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0037",
+    "contestIdType": "internal"
   },
   {
     "name": "GAME7DAYS",
@@ -458,7 +532,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal"
   },
   {
     "name": "inside digital",
@@ -470,7 +546,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0039",
+    "contestIdType": "internal"
   },
   {
     "name": "Gipfelfieber",
@@ -482,7 +560,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0040",
+    "contestIdType": "internal"
   },
   {
     "name": "TV Movie",
@@ -494,7 +574,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0041",
+    "contestIdType": "internal"
   },
   {
     "name": "Allround-PC",
@@ -506,7 +588,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0042",
+    "contestIdType": "internal"
   },
   {
     "name": "auto motor und sport",
@@ -518,7 +602,9 @@
     "category": "Sachpreise / Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0043",
+    "contestIdType": "internal"
   },
   {
     "name": "concerti",
@@ -530,7 +616,9 @@
     "category": "Erlebnis / Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0044",
+    "contestIdType": "internal"
   },
   {
     "name": "DAB+",
@@ -542,7 +630,9 @@
     "category": "Technik",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0045",
+    "contestIdType": "internal"
   },
   {
     "name": "Nordseekrimiwelt",
@@ -556,7 +646,9 @@
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
     "eligibility": "excluded",
     "rules": "https://nordseekrimiwelt.de/adventskalender/teilnahmebedingungen/",
-    "note": "Newsletter-Abonnement laut offiziellen Teilnahmebedingungen erforderlich."
+    "note": "Newsletter-Abonnement laut offiziellen Teilnahmebedingungen erforderlich.",
+    "contestId": "gsm-2026-0046",
+    "contestIdType": "internal"
   },
   {
     "name": "EWE",
@@ -568,7 +660,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0047",
+    "contestIdType": "internal"
   },
   {
     "name": "ELTERN",
@@ -580,7 +674,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0048",
+    "contestIdType": "internal"
   },
   {
     "name": "exclusiv reisen",
@@ -592,7 +688,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0049",
+    "contestIdType": "internal"
   },
   {
     "name": "Gamers.plus",
@@ -604,7 +702,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0050",
+    "contestIdType": "internal"
   },
   {
     "name": "MYC Media",
@@ -616,7 +716,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0051",
+    "contestIdType": "internal"
   },
   {
     "name": "Hardwareluxx",
@@ -628,7 +730,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0052",
+    "contestIdType": "internal"
   },
   {
     "name": "PlayStation",
@@ -640,7 +744,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0053",
+    "contestIdType": "internal"
   },
   {
     "name": "Insel Sylt",
@@ -652,7 +758,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0054",
+    "contestIdType": "internal"
   },
   {
     "name": "be-outdoor",
@@ -664,7 +772,9 @@
     "category": "Sachpreise / Erlebnis",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0055",
+    "contestIdType": "internal"
   },
   {
     "name": "OUTDOOR / KLETTERN",
@@ -676,7 +786,9 @@
     "category": "Sachpreise / Erlebnis",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0056",
+    "contestIdType": "internal"
   },
   {
     "name": "EDEKA & Ferrero",
@@ -688,7 +800,9 @@
     "category": "Reisen / Gutscheine",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0057",
+    "contestIdType": "internal"
   },
   {
     "name": "Hotel MOA Berlin",
@@ -700,7 +814,9 @@
     "category": "Reisen / Erlebnis",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0058",
+    "contestIdType": "internal"
   },
   {
     "name": "dm Online",
@@ -712,7 +828,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0059",
+    "contestIdType": "internal"
   },
   {
     "name": "Suppligator",
@@ -724,7 +842,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0060",
+    "contestIdType": "internal"
   },
   {
     "name": "REWE Reisen",
@@ -736,7 +856,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0061",
+    "contestIdType": "internal"
   },
   {
     "name": "Condor",
@@ -748,7 +870,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0062",
+    "contestIdType": "internal"
   },
   {
     "name": "Familyflair",
@@ -760,7 +884,9 @@
     "category": "Gutscheine",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0063",
+    "contestIdType": "internal"
   },
   {
     "name": "Wahl-Group",
@@ -772,7 +898,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0064",
+    "contestIdType": "internal"
   },
   {
     "name": "A-ROSA / DSR",
@@ -784,7 +912,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0065",
+    "contestIdType": "internal"
   },
   {
     "name": "Mindfactory",
@@ -796,7 +926,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0066",
+    "contestIdType": "internal"
   },
   {
     "name": "Vorwerk",
@@ -808,7 +940,9 @@
     "category": "Haushalt",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0067",
+    "contestIdType": "internal"
   },
   {
     "name": "Insel Usedom",
@@ -820,7 +954,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0068",
+    "contestIdType": "internal"
   },
   {
     "name": "Mosellandtouristik",
@@ -832,7 +968,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0069",
+    "contestIdType": "internal"
   },
   {
     "name": "Chiemgau Tourismus",
@@ -844,7 +982,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0070",
+    "contestIdType": "internal"
   },
   {
     "name": "Viventura",
@@ -856,7 +996,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0071",
+    "contestIdType": "internal"
   },
   {
     "name": "Open Experience",
@@ -868,7 +1010,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0072",
+    "contestIdType": "internal"
   },
   {
     "name": "Medical Tribune",
@@ -880,7 +1024,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0073",
+    "contestIdType": "internal"
   },
   {
     "name": "Livento",
@@ -892,7 +1038,9 @@
     "category": "Sachpreise",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0074",
+    "contestIdType": "internal"
   },
   {
     "name": "Büsum Tourismus",
@@ -904,7 +1052,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0075",
+    "contestIdType": "internal"
   },
   {
     "name": "Bahnland Bayern",
@@ -916,7 +1066,9 @@
     "category": "Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0076",
+    "contestIdType": "internal"
   },
   {
     "name": "Basic Tutorials",
@@ -928,7 +1080,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0077",
+    "contestIdType": "internal"
   },
   {
     "name": "CASIO",
@@ -940,7 +1094,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0078",
+    "contestIdType": "internal"
   },
   {
     "name": "Coppenrath & Wiese",
@@ -952,7 +1108,9 @@
     "category": "Lebensmittel",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0079",
+    "contestIdType": "internal"
   },
   {
     "name": "TARGOBANK",
@@ -964,7 +1122,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0080",
+    "contestIdType": "internal"
   },
   {
     "name": "t3n",
@@ -976,7 +1136,9 @@
     "category": "Technik",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0081",
+    "contestIdType": "internal"
   },
   {
     "name": "Asmodee",
@@ -988,7 +1150,9 @@
     "category": "Spiele",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0082",
+    "contestIdType": "internal"
   },
   {
     "name": "Netto APPventskalender",
@@ -1000,7 +1164,9 @@
     "category": "Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "excluded"
+    "eligibility": "excluded",
+    "contestId": "gsm-2026-0083",
+    "contestIdType": "internal"
   },
   {
     "name": "ALTERNATE",
@@ -1015,7 +1181,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0084",
+    "contestIdType": "internal"
   },
   {
     "name": "EURONICS",
@@ -1030,7 +1198,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0085",
+    "contestIdType": "internal"
   },
   {
     "name": "Netzwelt / MediaMarkt",
@@ -1045,7 +1215,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0086",
+    "contestIdType": "internal"
   },
   {
     "name": "Tatonka",
@@ -1060,7 +1232,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0087",
+    "contestIdType": "internal"
   },
   {
     "name": "Hankook",
@@ -1075,7 +1249,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0088",
+    "contestIdType": "internal"
   },
   {
     "name": "Müller – Spielwaren",
@@ -1090,7 +1266,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0089",
+    "contestIdType": "internal"
   },
   {
     "name": "Blauer Engel",
@@ -1105,7 +1283,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+    "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen",
+    "contestId": "gsm-2026-0090",
+    "contestIdType": "internal"
   },
   {
     "name": "Häfft",
@@ -1119,7 +1299,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterseite, 01.12.2026"
+    "source": "Offizielle Veranstalterseite, 01.12.2026",
+    "contestId": "gsm-2026-0091",
+    "contestIdType": "internal"
   },
   {
     "name": "Goebel Porzellan",
@@ -1133,7 +1315,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterseite, 01.12.2026"
+    "source": "Offizielle Veranstalterseite, 01.12.2026",
+    "contestId": "gsm-2026-0092",
+    "contestIdType": "internal"
   },
   {
     "name": "Terramania",
@@ -1147,7 +1331,9 @@
     "elig": "candidate",
     "eligibility": "candidate",
     "bot": "Ungeklärt",
-    "source": "Offizielle Veranstalterseite, 01.12.2026"
+    "source": "Offizielle Veranstalterseite, 01.12.2026",
+    "contestId": "gsm-2026-0093",
+    "contestIdType": "internal"
   },
   {
     "name": "KALTBACH / Emmi",
