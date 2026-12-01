@@ -49,7 +49,7 @@
   },
   {
     "name": "ADAC Reisen",
-    "url": "https://www.adacreisen.de/adventskalender-gewinn-details-einloesebedingungen",
+    "url": "https://www.adacreisen.de/mehr-urlaub/adventskalender2026",
     "elig": "check",
     "start": "2026-12-01",
     "end": "2026-12-24",
@@ -57,7 +57,8 @@
     "category": "Reisen",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "rules": "https://www.adacreisen.de/teilnahmebedingungen-adventskalender"
   },
   {
     "name": "Handyhase",
@@ -76,12 +77,14 @@
     "url": "https://spiele.connect.de/adventskalender/?itm_content=tuerchen&itm_term=connect",
     "elig": "check",
     "start": "2026-12-01",
-    "end": "2026-12-24",
+    "end": "2026-12-26",
     "freq": "daily",
     "category": "Technik / Reisen",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "note": "Tagespreis nur am jeweiligen Tag. Fehlende Quizfragen bis 26.12. für den Hauptgewinn nachholbar, kein rückwirkender Tagespreis.",
+    "rules": "https://www.connect.de/ratgeber/adventskalender-2026-gewinnspiel-registrieren-anmelden-kostenlos-3214409.html"
   },
   {
     "name": "FOCUS online",
@@ -219,13 +222,15 @@
     "name": "tesa",
     "url": "https://www.tesa.com/de-de/buero-und-zuhause",
     "elig": "check",
-    "start": "2026-12-01",
-    "end": "2026-12-24",
-    "freq": "daily",
+    "start": "2026-12-24",
+    "end": "2026-12-31",
+    "freq": "once",
     "category": "Technik / Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "candidate",
+    "note": "24 Rätsel ergeben einen Lösungssatz. Nur einmaliges Absenden vom 24.–31.12.; kein täglicher Gewinn. Fragen bleiben abrufbar.",
+    "rules": "https://www.tesa.com/de-de/buero-und-zuhause/lp/teilnahmebedingungen-consumer-gewinnspiel-adventskalender"
   },
   {
     "name": "Aral",
@@ -542,14 +547,16 @@
   {
     "name": "Nordseekrimiwelt",
     "url": "https://nordseekrimiwelt.de/adventskalender/gewinnspiel/",
-    "elig": "candidate",
+    "elig": "blocked",
     "start": "2026-12-01",
     "end": "2026-12-26",
     "freq": "daily",
     "category": "Reisen / Sachpreise",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate"
+    "eligibility": "excluded",
+    "rules": "https://nordseekrimiwelt.de/adventskalender/teilnahmebedingungen/",
+    "note": "Newsletter-Abonnement laut offiziellen Teilnahmebedingungen erforderlich."
   },
   {
     "name": "EWE",
@@ -1099,5 +1106,47 @@
     "eligibility": "candidate",
     "bot": "Ungeklärt",
     "source": "Offizielle Veranstalterangaben geprüft am 01.12.2026; Formular ggf. selbst prüfen"
+  },
+  {
+    "name": "Häfft",
+    "url": "https://www.haefft.de/adventskalender.html",
+    "rules": "https://www.haefft.de/teilnahmebedingungen-haefft-adventskalender.html",
+    "category": "Sachpreise",
+    "note": "Offizielle Bedingungen: kostenlos, ab 18, Wohnsitz Deutschland, tägliche Quizfrage per Formular; nur am jeweiligen Tag. Konkrete Preise und Frage noch offen.",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "elig": "candidate",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "source": "Offizielle Veranstalterseite, 01.12.2026"
+  },
+  {
+    "name": "Goebel Porzellan",
+    "url": "https://www.goebel-shop.de/adventskalender",
+    "rules": "https://www.goebel-shop.de/adventskalender",
+    "category": "Haushalt / Sachpreise",
+    "note": "Offizieller Kalender 2026 mit Porzellanpreisen; Teilnahme über verlinkte Veranstalterseite. Teilnahmeweg, tägliche Frist und konkrete Preise noch prüfen.",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "elig": "candidate",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "source": "Offizielle Veranstalterseite, 01.12.2026"
+  },
+  {
+    "name": "Terramania",
+    "url": "https://terramania.de/adventskalender",
+    "rules": "https://terramania.de/article/teilnahmebedingungen",
+    "category": "Reisen / Sachpreise",
+    "note": "Offizieller Kalender und Teilnahmebedingungen 2026 gefunden; nur am jeweiligen Türchentag. Vollständiges Formular und Bedingungen noch prüfen.",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "elig": "candidate",
+    "eligibility": "candidate",
+    "bot": "Ungeklärt",
+    "source": "Offizielle Veranstalterseite, 01.12.2026"
   }
 ]
