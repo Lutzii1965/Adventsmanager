@@ -1,7 +1,7 @@
 [
   {
     "name": "WELT AM SONNTAG – Adventsrätsel 1",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "url": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
     "start": "2026-11-28",
     "end": "2026-12-06",
@@ -16,7 +16,7 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Offizielle Preise und kostenlose Online-Teilnahme laut Bedingungen; eingebettetes Formular und konkrete Rätsellösung nicht geprüft. An-/Abreise zur Kreuzfahrt auf eigene Kosten, Betrag unbekannt.",
+    "explanation": "Offizielle Preise und kostenlose Online-Teilnahme laut Bedingungen; eingebettetes Formular und konkrete Rätsellösung nicht geprüft. An-/Abreise zur Kreuzfahrt auf eigene Kosten, Betrag unbekannt. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft.",
     "sources": [
       "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
       "https://www.welt.de/vermischtes/specials/article6b096e993d0d9d6539f8f98f/advents-gewinnspiel-2026-teilnahmebedingungen.html"
@@ -31,42 +31,8 @@
     "deadlineSource": "https://www.welt.de/vermischtes/specials/article6b096e993d0d9d6539f8f98f/advents-gewinnspiel-2026-teilnahmebedingungen.html"
   },
   {
-    "name": "plugged – Adventskalender",
-    "contestId": "gsm-2026-plugged-advent",
-    "contestIdType": "internal",
-    "start": "2026-12-01",
-    "end": "2026-12-24",
-    "freq": "daily",
-    "category": "Technik",
-    "eligibility": "candidate",
-    "bot": "Verboten",
-    "termsUrl": "https://plugged.de/adventskalender/teilnahmebedingungen/",
-    "checkedAt": "2026-12-02",
-    "date": "2026-12-02",
-    "url": "https://plugged.de/adventskalender/tuer-02-sonos-beam-sub-mini/",
-    "prize": "Sonos Beam (Gen 2) und Sub Mini (ein Set)",
-    "prizeValueEUR": 998,
-    "valueStatus": "official",
-    "valueScope": "daily",
-    "valueSource": "https://plugged.de/adventskalender/tuer-02-sonos-beam-sub-mini/",
-    "mainPrizeEUR": null,
-    "question": "",
-    "answer": "",
-    "confidence": "noquiz",
-    "explanation": "Offizielles Türchen samt vollständigem Formular geprüft. Werbeeinwilligungen und Newsletter freiwillig; E-Mail-Bestätigung erforderlich. Veranstalter nennt 998 € Warenwert (UVP), Hersteller bietet Set für 898 € an. Automatisierte Teilnahme untersagt.",
-    "sources": [
-      "https://plugged.de/adventskalender/tuer-02-sonos-beam-sub-mini/",
-      "https://plugged.de/adventskalender/teilnahmebedingungen/",
-      "https://www.sonos.com/de-de/shop/entertainment-set-beam-sub-mini"
-    ],
-    "deadline": "2026-12-02T23:59:00+01:00",
-    "deadlineSource": "https://plugged.de/adventskalender/teilnahmebedingungen/",
-    "winnerCount": 1,
-    "confirmationRequired": true
-  },
-  {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -81,7 +47,7 @@
     "question": "",
     "answer": "",
     "confidence": "noquiz",
-    "explanation": "Bargeldverlosung ohne Newsletter; E-Mail bestätigen. Die zusätzlichen Gutscheine setzen einen Newsletter voraus und sind nicht Bestandteil dieses Eintrags.",
+    "explanation": "Formular und Bedingungen erneut geprüft: 250 € ohne Gewinner-Mail, E-Mail-Bestätigung erforderlich. Freiwillig fünf Zusatzlose durch Antwort mit Los auf die Bestätigungsmail. Gutscheinpool nur mit Abo, nicht berücksichtigt.",
     "sources": [
       "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
       "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen"
@@ -89,7 +55,7 @@
     "eligibility": "candidate",
     "bot": "Ungeklärt",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "contestId": "gsm-2026-12gewinn-dezember",
     "termsUrl": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
     "winnerCount": 1,
@@ -99,7 +65,7 @@
   },
   {
     "name": "Tchibo – BILD Weihnachtsgewinnspiel",
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
     "start": "2026-11-30",
     "end": "2026-12-06",
@@ -114,7 +80,7 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Aktionsseite und Bedingungen geprüft; aktuelles Formular und konkrete Frage nicht verifiziert.",
+    "explanation": "Aktionsseite und Bedingungen geprüft; aktuelles Formular und konkrete Frage nicht verifiziert. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft.",
     "sources": [
       "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
       "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb"
@@ -130,14 +96,14 @@
     "deadlineSource": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb"
   },
   {
-    "name": "ADAC Reisen",
-    "date": "2026-12-02",
-    "url": "https://www.adacreisen.de/mehr-urlaub/adventskalender2026",
+    "name": "GAME7DAYS",
+    "date": "2026-12-01",
+    "url": "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/",
     "start": "2026-12-01",
-    "end": "2026-12-24",
+    "end": "2027-01-03",
     "freq": "daily",
-    "category": "Reisen",
-    "prize": "Lufthansa-Koffer",
+    "category": "Technik",
+    "prize": "Nintendo-Switch-Spiel: Sticky Business, Orbital Bullet oder Lacuna",
     "prizeValueEUR": null,
     "valueStatus": "unknown",
     "valueScope": "daily",
@@ -146,30 +112,29 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Offizieller Gewinnplan für Türchen 2. Wert, konkrete Frage und individueller Türchenlink nicht verifiziert. Keine automatisierte Teilnahme.",
+    "explanation": "Offizielle Türchenseite und Teilnahmebedingungen geprüft; Formularfelder nicht vollständig extrahierbar, daher Quizstatus unbekannt. Sichtbare Gewinnauswahl ist keine Wissensfrage. Kostenlose persönliche Teilnahme ab 18 mit Wohnsitz Deutschland; automatisierte Teilnahme kann zum Ausschluss führen. Einzelwert nicht belegt.",
     "sources": [
-      "https://www.adacreisen.de/mehr-urlaub/adventskalender2026",
-      "https://www.adacreisen.de/teilnahmebedingungen-adventskalender",
-      "https://www.adacreisen.de/adventskalender-gewinn-details-einloesebedingungen"
+      "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/"
     ],
     "eligibility": "candidate",
     "bot": "Verboten",
+    "contestId": "gsm-2026-0038",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-02",
-    "contestId": "gsm-2026-0005",
-    "termsUrl": "https://www.adacreisen.de/teilnahmebedingungen-adventskalender",
-    "deadline": "2026-12-30T23:59:00+01:00",
-    "deadlineSource": "https://www.adacreisen.de/teilnahmebedingungen-adventskalender"
+    "winnerCount": 9,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/",
+    "termsUrl": "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/",
+    "checkedAt": "2026-12-03"
   },
   {
-    "name": "Die Stadtgärtner",
+    "name": "GAME7DAYS",
     "date": "2026-12-02",
-    "url": "https://www.diestadtgaertner.de/pages/adventskalender-2026",
-    "start": "2026-12-01",
-    "end": "2026-12-24",
+    "url": "https://game7days.de/2026/12/02/adventskalender-2026-tuerchen-02/",
+    "start": "2026-12-02",
+    "end": "2027-01-03",
     "freq": "daily",
-    "category": "Haushalt",
-    "prize": "NICAMA Winterseifen",
+    "category": "Technik",
+    "prize": "Sudden Strike 5 – Steam-Key",
     "prizeValueEUR": null,
     "valueStatus": "unknown",
     "valueScope": "daily",
@@ -178,16 +143,49 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Offizielle Kalenderseite und Teilnahmebedingungen geprüft, Tagespreis laut Kalender. Eingebettetes Formular, Frage und Einzelwert nicht verifiziert.",
+    "explanation": "Offizielle Türchenseite und Teilnahmebedingungen geprüft; Formularfelder nicht vollständig extrahierbar, daher Quizstatus unbekannt. Kostenlose persönliche Teilnahme ab 18 mit Wohnsitz Deutschland; automatisierte Teilnahme kann zum Ausschluss führen. Einzelwert nicht belegt.",
     "sources": [
-      "https://www.diestadtgaertner.de/pages/adventskalender-2026",
-      "https://www.diestadtgaertner.de/pages/teilnahmebedingungen-adventskalender-2026"
+      "https://game7days.de/2026/12/02/adventskalender-2026-tuerchen-02/"
     ],
     "eligibility": "candidate",
-    "bot": "Ungeklärt",
+    "bot": "Verboten",
+    "contestId": "gsm-2026-0038",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-02",
-    "contestId": "gsm-2026-stadtgaertner-advent",
-    "termsUrl": "https://www.diestadtgaertner.de/pages/teilnahmebedingungen-adventskalender-2026"
+    "winnerCount": 1,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/02/adventskalender-2026-tuerchen-02/",
+    "termsUrl": "https://game7days.de/2026/12/02/adventskalender-2026-tuerchen-02/",
+    "checkedAt": "2026-12-03"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-03",
+    "url": "https://game7days.de/2026/12/03/adventskalender-2026-tuerchen-03/",
+    "start": "2026-12-03",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Technik",
+    "prize": "World of Tanks: HEAT – digitaler Gewinncode",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizielle Türchenseite und Teilnahmebedingungen geprüft; Formularfelder nicht vollständig extrahierbar, daher Quizstatus unbekannt. Kostenlose persönliche Teilnahme ab 18 mit Wohnsitz Deutschland; automatisierte Teilnahme kann zum Ausschluss führen. Einzelwert nicht belegt.",
+    "sources": [
+      "https://game7days.de/2026/12/03/adventskalender-2026-tuerchen-03/"
+    ],
+    "eligibility": "candidate",
+    "bot": "Verboten",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "winnerCount": 2,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/03/adventskalender-2026-tuerchen-03/",
+    "termsUrl": "https://game7days.de/2026/12/03/adventskalender-2026-tuerchen-03/",
+    "checkedAt": "2026-12-03"
   }
 ]
