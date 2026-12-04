@@ -360,16 +360,19 @@
   {
     "name": "NESCAFÉ",
     "url": "https://www.nescafe.com/de/unsere-aktionen/adventskalender",
-    "elig": "check",
+    "elig": "blocked",
     "start": "2026-12-01",
     "end": "2026-12-24",
     "freq": "daily",
     "category": "Sachpreise",
     "bot": "Verboten",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate",
+    "eligibility": "excluded",
     "contestId": "gsm-2026-0026",
-    "contestIdType": "internal"
+    "contestIdType": "internal",
+    "note": "Verpflichtendes Newsletter-Abonnement mit Bestätigung laut offizieller Aktionsseite bzw. Teilnahmebedingungen.",
+    "termsUrl": "https://www.nescafe.com/de/unsere-aktionen/adventskalender/teilnahmebedingungen",
+    "checkedAt": "2026-12-04"
   },
   {
     "name": "LEONARDO",
@@ -810,16 +813,19 @@
   {
     "name": "Hotel MOA Berlin",
     "url": "https://moa.de/xmas/",
-    "elig": "candidate",
+    "elig": "blocked",
     "start": "2026-11-29",
     "end": "2026-12-24",
     "freq": "weekly_sun",
     "category": "Reisen / Erlebnis",
     "bot": "Ungeklärt",
     "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate",
+    "eligibility": "excluded",
     "contestId": "gsm-2026-0058",
-    "contestIdType": "internal"
+    "contestIdType": "internal",
+    "note": "Verpflichtendes Newsletter-Abonnement mit Bestätigung laut offizieller Aktionsseite bzw. Teilnahmebedingungen.",
+    "termsUrl": "https://moa.de/xmas/",
+    "checkedAt": "2026-12-04"
   },
   {
     "name": "dm Online",
