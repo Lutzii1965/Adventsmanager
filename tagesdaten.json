@@ -1,7 +1,7 @@
 [
   {
     "name": "WELT AM SONNTAG – Adventsrätsel 1",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "url": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
     "start": "2026-11-28",
     "end": "2026-12-06",
@@ -16,7 +16,7 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Offizielle Preise und kostenlose Online-Teilnahme laut Bedingungen; eingebettetes Formular und konkrete Rätsellösung nicht geprüft. An-/Abreise zur Kreuzfahrt auf eigene Kosten, Betrag unbekannt. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
+    "explanation": "Offizielle Preise und kostenlose Online-Teilnahme laut Bedingungen; eingebettetes Formular und konkrete Rätsellösung nicht geprüft. An-/Abreise zur Kreuzfahrt auf eigene Kosten, Betrag unbekannt. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung. Am 05.12. aufgrund zuvor belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
     "sources": [
       "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
       "https://www.welt.de/vermischtes/specials/article6b096e993d0d9d6539f8f98f/advents-gewinnspiel-2026-teilnahmebedingungen.html"
@@ -32,7 +32,7 @@
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -47,7 +47,7 @@
     "question": "",
     "answer": "",
     "confidence": "noquiz",
-    "explanation": "Formular und Bedingungen erneut geprüft: 250 € ohne Gewinner-Mail, E-Mail-Bestätigung erforderlich. Freiwillig fünf Zusatzlose durch Antwort mit Los auf die Bestätigungsmail. Gutscheinpool nur mit Abo, nicht berücksichtigt. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
+    "explanation": "Formular und Bedingungen erneut geprüft: 250 € ohne Gewinner-Mail, E-Mail-Bestätigung erforderlich. Freiwillig fünf Zusatzlose durch Antwort mit Los auf die Bestätigungsmail. Gutscheinpool nur mit Abo, nicht berücksichtigt. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung. Am 05.12. aufgrund zuvor belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
     "sources": [
       "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
       "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen"
@@ -65,7 +65,7 @@
   },
   {
     "name": "Tchibo – BILD Weihnachtsgewinnspiel",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
     "start": "2026-11-30",
     "end": "2026-12-06",
@@ -80,7 +80,7 @@
     "question": "",
     "answer": "",
     "confidence": "unknown",
-    "explanation": "Aktionsseite und Bedingungen geprüft; aktuelles Formular und konkrete Frage nicht verifiziert. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
+    "explanation": "Aktionsseite und Bedingungen geprüft; aktuelles Formular und konkrete Frage nicht verifiziert. Fortgeführt aufgrund zuvor belegter offener Frist; heute nicht erneut vollständig geprüft. Am 04.12. aufgrund belegter offener Frist fortgeführt; keine erneute Formularprüfung. Am 05.12. aufgrund zuvor belegter offener Frist fortgeführt; keine erneute Formularprüfung.",
     "sources": [
       "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
       "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb"
@@ -218,5 +218,36 @@
     "deadlineSource": "https://game7days.de/2026/12/04/adventskalender-2026-tuerchen-04/",
     "termsUrl": "https://game7days.de/2026/12/04/adventskalender-2026-tuerchen-04/",
     "checkedAt": "2026-12-04"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-05",
+    "url": "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/",
+    "start": "2026-12-05",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Technik",
+    "prize": "Hela: Of Mice and Magic – digitaler Spielcode",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizielle Türchenseite und Bedingungen geprüft: kostenlos ab 18 mit Wohnsitz Deutschland, zwei einzeln verloste Codes, keine Pflichtwerbung laut Bedingungen. Formularfelder nicht vollständig sichtbar; Quizstatus und Einzelwert unbekannt. Automatisierte Teilnahme kann zum Ausschluss führen.",
+    "sources": [
+      "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/"
+    ],
+    "eligibility": "candidate",
+    "bot": "Verboten",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "winnerCount": 2,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/",
+    "termsUrl": "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/",
+    "checkedAt": "2026-12-05"
   }
 ]
