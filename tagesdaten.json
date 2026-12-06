@@ -1,7 +1,7 @@
 [
   {
     "name": "WELT AM SONNTAG – Adventsrätsel 1",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
     "start": "2026-11-28",
     "end": "2026-12-06",
@@ -32,7 +32,7 @@
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -65,7 +65,7 @@
   },
   {
     "name": "Tchibo – BILD Weihnachtsgewinnspiel",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
     "start": "2026-11-30",
     "end": "2026-12-06",
@@ -249,5 +249,36 @@
     "deadlineSource": "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/",
     "termsUrl": "https://game7days.de/2026/12/05/adventskalender-2026-tuerchen-05-hela/",
     "checkedAt": "2026-12-05"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-06",
+    "url": "https://game7days.de/2026/12/06/adventskalender-2026-tuerchen-06-audio-technica-ath-m20xbt/",
+    "start": "2026-12-06",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Technik",
+    "prize": "Audio-Technica ATH-M20xBT Bluetooth-Kopfhörer",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "unknown",
+    "explanation": "Offizielle Bedingungen im aktuellen Suchindex: kostenlos ab 18, Wohnsitz Deutschland, keine Pflichtwerbung, Zufallsauslosung, kostenloser Versand. Direktabruf fehlgeschlagen; Formular nicht verifiziert. Automatisierte Teilnahme kann zum Ausschluss führen.",
+    "sources": [
+      "https://game7days.de/2026/12/06/adventskalender-2026-tuerchen-06-audio-technica-ath-m20xbt/"
+    ],
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "bot": "Verboten",
+    "winnerCount": 1,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/06/adventskalender-2026-tuerchen-06-audio-technica-ath-m20xbt/",
+    "termsUrl": "https://game7days.de/2026/12/06/adventskalender-2026-tuerchen-06-audio-technica-ath-m20xbt/",
+    "checkedAt": "2026-12-06"
   }
 ]
