@@ -1491,5 +1491,22 @@
     "bot": "Ungeklärt",
     "contestIdType": "internal",
     "checkedAt": "2026-12-02"
+  },
+  {
+    "name": "Memory PC – Adventskalender",
+    "url": "https://www.memorypc.de/aktionen/adventskalender/",
+    "contestId": "gsm-2026-memorypc-advent",
+    "contestIdType": "internal",
+    "eligibility": "excluded",
+    "explanation": "Pflichtnewsletter gemäß § 3 und § 7",
+    "sources": [
+      "https://www.memorypc.de/aktionen/adventskalender-teilnahmebedingungen/"
+    ],
+    "termsUrl": "https://www.memorypc.de/aktionen/adventskalender-teilnahmebedingungen/",
+    "checkedAt": "2026-12-07",
+    "start": "2026-11-30",
+    "end": "2027-01-04",
+    "freq": "weekly",
+    "category": "Technik"
   }
 ]
