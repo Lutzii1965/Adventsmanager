@@ -34,7 +34,7 @@
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -57,7 +57,7 @@
     "eligibility": "candidate",
     "bot": "Ungeklärt",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "contestId": "gsm-2026-12gewinn-dezember",
     "termsUrl": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
     "winnerCount": 1,
@@ -281,5 +281,36 @@
     "deadlineSource": "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/",
     "termsUrl": "https://game7days.de/2026/12/01/adventskalender-2026-tuerchen-01/",
     "checkedAt": "2026-12-03"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-09",
+    "url": "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/",
+    "start": "2026-12-09",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Gaming",
+    "prize": "World of Warships (PC) – einer von fünf digitalen Codes",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "noquiz",
+    "explanation": "Offizielle Bedingungen und Datenschutzhinweise beschreiben Zufallsauslosung und erforderliche Angaben ohne Wissensfrage; Formular selbst nicht vollständig auslesbar. Kostenlos ab 18, Wohnsitz Deutschland, keine Pflichtwerbung laut Bedingungen. Automatisierte Teilnahme kann zum Ausschluss führen.",
+    "sources": [
+      "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/"
+    ],
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "bot": "Verboten",
+    "winnerCount": 5,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/",
+    "termsUrl": "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/",
+    "checkedAt": "2026-12-09"
   }
 ]
