@@ -346,16 +346,18 @@
   {
     "name": "HiFi-Journal",
     "url": "https://www.hifi-journal.de/adventskalender-2026",
-    "elig": "check",
+    "elig": "blocked",
     "start": "2026-12-01",
     "end": "2026-12-24",
     "freq": "daily",
     "category": "Technik",
     "bot": "Ungeklärt",
-    "source": "Katalog Adventsmanager 7; Recherchebestand, nicht neu verifiziert",
-    "eligibility": "candidate",
+    "source": "Offizielle Teilnahmebedingungen § 1 und § 8: Community-Konto mit Newsletter-Zustimmung erforderlich.",
+    "eligibility": "excluded",
     "contestId": "gsm-2026-0025",
-    "contestIdType": "internal"
+    "contestIdType": "internal",
+    "termsUrl": "https://www.hifi-journal.de/adventskalender-2026",
+    "checkedAt": "2026-12-09"
   },
   {
     "name": "NESCAFÉ",
@@ -1369,12 +1371,13 @@
     "note": "Aktionsseite und Bedingungen geprüft; aktuelles Formular und konkrete Frage nicht verifiziert.",
     "contestId": "tchibo-bild-weihnachten-2026-11-30",
     "bot": "Ungeklärt",
-    "elig": "check",
-    "eligibility": "candidate",
+    "elig": "blocked",
+    "eligibility": "excluded",
     "contestIdType": "internal",
     "termsUrl": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb",
     "source": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-premium-bettwaesche-von-tchibo-6b0568275842ff528b9e6eb8",
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "exclusionReason": "Belegte Teilnahmefrist abgelaufen"
   },
   {
     "name": "WELT AM SONNTAG – Adventsrätsel 1",
@@ -1384,14 +1387,15 @@
     "freq": "once",
     "category": "Reisen",
     "bot": "Ungeklärt",
-    "eligibility": "candidate",
-    "elig": "check",
+    "eligibility": "excluded",
+    "elig": "blocked",
     "contestId": "gsm-2026-wams-advent-1",
     "contestIdType": "internal",
     "termsUrl": "https://www.welt.de/vermischtes/specials/article6b096e993d0d9d6539f8f98f/advents-gewinnspiel-2026-teilnahmebedingungen.html",
     "source": "https://www.welt.de/weltplus/gewinnspiele/article6afd7aeffc384ca056385e02/welt-am-sonntag-adventsraetsel-2026-die-gewinne-am-1-advent.html",
     "note": "Offizielle Preise und kostenlose Online-Teilnahme laut Bedingungen; eingebettetes Formular und konkrete Rätsellösung nicht geprüft. An-/Abreise zur Kreuzfahrt auf eigene Kosten, Betrag unbekannt.",
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-02",
+    "exclusionReason": "Belegte Teilnahmefrist abgelaufen"
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
@@ -1508,5 +1512,21 @@
     "end": "2027-01-04",
     "freq": "weekly",
     "category": "Technik"
+  },
+  {
+    "name": "Hardware-Journal",
+    "url": "https://www.hardware-journal.de/adventskalender-2026",
+    "elig": "blocked",
+    "eligibility": "excluded",
+    "start": "2026-12-01",
+    "end": "2026-12-24",
+    "freq": "daily",
+    "category": "Technik",
+    "bot": "Ungeklärt",
+    "source": "Offizielle Teilnahmebedingungen § 1 und § 8: Community-Konto mit Newsletter-Zustimmung erforderlich.",
+    "termsUrl": "https://www.hardware-journal.de/adventskalender-2026",
+    "checkedAt": "2026-12-09",
+    "contestId": "gsm-2026-hardware-journal-advent",
+    "contestIdType": "internal"
   }
 ]
