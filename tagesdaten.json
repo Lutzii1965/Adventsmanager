@@ -34,7 +34,7 @@
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -57,7 +57,7 @@
     "eligibility": "candidate",
     "bot": "Ungeklärt",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "contestId": "gsm-2026-12gewinn-dezember",
     "termsUrl": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
     "winnerCount": 1,
@@ -312,5 +312,36 @@
     "deadlineSource": "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/",
     "termsUrl": "https://game7days.de/2026/12/09/adventskalender-2026-tuerchen-09-world-of-warships/",
     "checkedAt": "2026-12-09"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-10",
+    "url": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+    "start": "2026-12-10",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Gaming",
+    "prize": "Permafrost – Ultimate Edition (PC), digital",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "noquiz",
+    "explanation": "Offizielle Regeln und Datenschutzhinweise beschreiben Zufallsauslosung ohne Wissensfrage, kostenlose Teilnahme ab 18 mit Wohnsitz Deutschland, keine Pflichtwerbung. Formularfelder nicht vollständig auslesbar; automatisierte Teilnahme kann zum Ausschluss führen.",
+    "sources": [
+      "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/"
+    ],
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "bot": "Verboten",
+    "winnerCount": 3,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+    "termsUrl": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
+    "checkedAt": "2026-12-10"
   }
 ]
