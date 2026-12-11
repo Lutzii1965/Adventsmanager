@@ -34,7 +34,7 @@
   },
   {
     "name": "12Gewinn – Monatsgewinnspiel Dezember",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
     "start": "2026-12-01",
     "end": "2026-12-31",
@@ -57,7 +57,7 @@
     "eligibility": "candidate",
     "bot": "Ungeklärt",
     "contestIdType": "internal",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "contestId": "gsm-2026-12gewinn-dezember",
     "termsUrl": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
     "winnerCount": 1,
@@ -344,5 +344,36 @@
     "deadlineSource": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
     "termsUrl": "https://game7days.de/2026/12/10/adventskalender-2026-tuerchen-10-permafrost-ultimate-edition/",
     "checkedAt": "2026-12-10"
+  },
+  {
+    "name": "GAME7DAYS",
+    "date": "2026-12-11",
+    "url": "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/",
+    "start": "2026-12-11",
+    "end": "2027-01-03",
+    "freq": "daily",
+    "category": "Comics",
+    "prize": "Panini Comic-Bundle mit fünf Marvel- und DC-Bänden",
+    "prizeValueEUR": null,
+    "valueStatus": "unknown",
+    "valueScope": "daily",
+    "valueSource": "",
+    "mainPrizeEUR": null,
+    "question": "",
+    "answer": "",
+    "confidence": "noquiz",
+    "explanation": "Offizielle Regeln und Datenschutzhinweise nennen Zufallsauslosung und erforderliche Angaben ohne Wissensfrage; Formularfelder nicht vollständig auslesbar. Kostenlos ab 18 mit Wohnsitz Deutschland, keine Pflichtwerbung laut Bedingungen, Versand kostenlos. Automatisierte Teilnahme kann zum Ausschluss führen.",
+    "sources": [
+      "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/"
+    ],
+    "eligibility": "candidate",
+    "contestId": "gsm-2026-0038",
+    "contestIdType": "internal",
+    "bot": "Verboten",
+    "winnerCount": 1,
+    "deadline": "2027-01-03T23:59:00+01:00",
+    "deadlineSource": "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/",
+    "termsUrl": "https://game7days.de/2026/12/11/adventskalender-2026-tuerchen-11-panini-comic-bundle/",
+    "checkedAt": "2026-12-11"
   }
 ]
